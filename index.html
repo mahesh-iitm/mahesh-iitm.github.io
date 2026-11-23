@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahesh Panchagnula</title>
+<meta name="description" content="Prof. Mahesh V. Panchagnula, Alumni Community Chair Professor, Applied Mechanics and Biomedical Engineering, IIT Madras.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a senior scientist's home page; calm, exact, generous with air.
+   IDEA: a shadowgraph plate, the backlit photograph of a spray, where liquid reads as dark silhouette on light.
+   PICTURE: a jet leaves a nozzle, breaks into ligaments and droplets, and the droplets become a network: his arc from sprays to data.
+   COLOUR and TYPE: backlight white, silhouette ink, prussian blue for links, one orange droplet accent. Spectral for names, Public Sans for text.
+   LAYOUT: full-bleed plate on top, name under it; then diagram-led sections (research flow, roles timeline, courses), deep band for the podcast. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f8fa,#0d131a);--ink:light-dark(#121921,#e8edf2);--mute:light-dark(#4a5866,#9cabb9);
+--blue:light-dark(#1d4e89,#86b6ee);--acc:light-dark(#d9480f,#ff8f57);--zone:light-dark(#e7edf3,#151f2a);
+--line:light-dark(#cfd8e1,#253342);--deep:light-dark(#13355d,#10233a);--glow:light-dark(#ffffff,#1b2836)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:21px;line-height:1.2}
+p{margin:0 0 .8em;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.zone{background:var(--zone)}
+.lede{color:var(--mute);font-size:17px;margin-top:12px}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav .me{font-family:Spectral,serif;font-weight:600;font-size:19px;color:var(--ink);text-decoration:none;margin-right:auto}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0;display:inline-block}
+nav ul a:hover{color:var(--blue)}
+/* hero */
+.plate{position:relative;height:clamp(240px,34vw,420px);background:radial-gradient(ellipse 70% 90% at 45% 50%,var(--glow),var(--zone));border-bottom:1px solid var(--line)}
+.plate svg{position:absolute;inset:0;width:100%;height:100%}
+.stages{display:grid;grid-template-columns:1.2fr 1fr 1fr 1.6fr;max-width:1240px;margin:0 auto;padding:8px max(5vw,16px) 0;color:var(--mute);font-size:13px}
+.stages span{border-left:1px solid var(--line);padding-left:8px}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end;padding-top:clamp(28px,4vw,48px)}
+.hero h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02;letter-spacing:-.01em}
+.hero .role{font-size:18px;margin-top:14px;max-width:44ch}
+.now{border-top:2px solid var(--ink);padding-top:12px}
+.now h3{font-size:17px;font-family:"Public Sans",sans-serif;margin-bottom:6px}
+.now ul{margin:0;padding:0;list-style:none}
+.now li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.path{list-style:none;margin:20px 0 0;padding:0;position:relative}
+.path::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.path li{position:relative;padding:0 0 16px 28px}
+.path li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--ink)}
+.path li.on::before{background:var(--acc);border-color:var(--acc)}
+.path b{display:block;font-weight:600}.path small{color:var(--mute);font-size:14px}
+.honours{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.honours span{background:var(--zone);padding:8px 14px;border-radius:6px;font-size:15px}
+.zone .honours span{background:var(--bg)}
+/* research flow */
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:36px;position:relative}
+.flow::before{content:"";position:absolute;top:13px;left:12px;right:12px;height:2px;background:linear-gradient(90deg,var(--ink),var(--blue) 60%,var(--acc))}
+.node{padding-right:22px;position:relative}
+.node .dot{width:28px;height:28px;border-radius:50%;background:var(--bg);border:2px solid var(--ink);position:relative;margin-bottom:16px}
+.node:nth-child(2) .dot{border-color:var(--blue)}
+.node:nth-child(3) .dot{border-color:var(--blue);background:var(--blue)}
+.node:nth-child(4) .dot{border-color:var(--acc);background:var(--acc)}
+.node p{color:var(--mute);font-size:15px;margin:8px 0 12px}
+.node ul{margin:0;padding:0;list-style:none}
+.node li{font-size:14.5px;padding:6px 0;border-top:1px solid var(--line)}
+.feature{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+.feature div{border-top:2px solid var(--ink);padding-top:12px}
+.feature small{color:var(--mute);font-size:14px;display:block;margin-top:6px}
+/* roles timeline */
+.gantt{margin-top:32px}
+.axis,.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:16px;align-items:center}
+.axis .ticks{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.row{padding:9px 0;border-bottom:1px solid var(--line)}
+.row .lbl{font-weight:600;font-size:15px;line-height:1.3}.row .lbl small{display:block;font-weight:400;color:var(--mute);font-size:13.5px}
+.track{position:relative;height:16px}
+.bar{position:absolute;top:0;height:16px;border-radius:8px;background:var(--blue)}
+.bar.live{background:linear-gradient(90deg,var(--blue),var(--acc))}
+.bar.fade{background:linear-gradient(90deg,var(--blue),transparent)}
+.built{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin-top:40px}
+.built a,.built div{display:block;padding:18px 0 0;border-top:2px solid var(--ink);color:var(--ink);text-decoration:none}
+.built p{color:var(--mute);font-size:15px;margin-top:6px}
+.built a h3{color:var(--blue)}
+/* podcast */
+.pod{background:var(--deep);color:#eef3f8}
+.pod a{color:#fff}
+.pod .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.pod .lede{color:#c3d2e2}
+.wave{display:flex;align-items:center;gap:5px;height:120px}
+.wave i{flex:1;background:#eef3f8;border-radius:3px;opacity:.85}
+.wave i.a{background:var(--acc);opacity:1}
+.guests{list-style:none;margin:18px 0 0;padding:0}
+.guests li{padding:8px 0;border-top:1px solid rgba(255,255,255,.18);font-size:15.5px}
+.guests small{color:#c3d2e2;display:block;font-size:14px}
+.pod .btn{border-color:#fff;color:#fff}.pod .btn.solid{background:#fff;color:#13355d}
+/* teaching */
+.courses{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:32px}
+.courses h3{margin-bottom:10px}
+.clist{list-style:none;margin:0;padding:0;columns:2 220px;column-gap:24px}
+.clist li{break-inside:avoid;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.clist code{font:600 13.5px "Public Sans",sans-serif;color:var(--blue);margin-right:8px;white-space:nowrap}
+.spot{background:var(--bg);padding:20px;border-radius:10px;margin-top:28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+.spot .num{font-family:Spectral,serif;font-size:52px;line-height:1;font-weight:600;color:var(--acc)}
+/* join */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px;counter-reset:s}
+.steps div{counter-increment:s;border-top:2px solid var(--ink);padding-top:12px}
+.steps div::before{content:counter(s);font-family:Spectral,serif;font-size:30px;color:var(--acc);display:block;line-height:1;margin-bottom:8px}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.who span{border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px}
+/* contact */
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:28px}
+.contact div{border-top:2px solid var(--ink);padding-top:12px}
+.contact small{color:var(--mute);display:block;font-size:14px}
+.contact .big{font-size:19px;font-weight:600;white-space:nowrap}
+.copy{margin-top:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:none;color:var(--ink);font:600 14px "Public Sans",sans-serif;cursor:pointer}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:24px max(5vw,16px)}
+.edge{opacity:0;animation:in .8s ease forwards}
+@keyframes in{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.edge{animation:none;opacity:1}html{scroll-behavior:auto}}
+/* publications */
+.pstats{display:flex;flex-wrap:wrap;gap:16px 48px;margin-top:28px;align-items:flex-end}
+.pstats div{font-size:14px;color:var(--mute)}
+.pstats b{display:block;font-family:Spectral,serif;font-size:clamp(36px,4.5vw,48px);line-height:1;color:var(--ink);font-weight:600}
+.years{display:flex;align-items:flex-end;gap:3px;height:120px;margin-top:28px;border-bottom:1px solid var(--line)}
+.years button{flex:1;height:100%;display:flex;align-items:flex-end;background:none;border:0;padding:0;cursor:pointer}
+.years i{display:block;width:100%;background:var(--blue);border-radius:2px 2px 0 0;min-height:2px}
+.years button.on i{background:var(--acc)}
+.years button:hover i{opacity:.75}
+.yaxis{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;margin-top:4px}
+.ptools{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 8px;align-items:center}
+.ptools input{flex:1 1 260px;min-height:44px;font:16px "Public Sans",sans-serif;padding:0 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 14.5px "Public Sans",sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.plist{list-style:none;margin:0;padding:0}
+.plist li{display:grid;grid-template-columns:3.5em minmax(0,1fr) auto;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.plist .yr{font-family:Spectral,serif;font-weight:600;font-size:18px;color:var(--mute)}
+.plist a{font-weight:600;text-decoration:none;color:var(--ink)}.plist a:hover{color:var(--blue);text-decoration:underline}
+.plist .au{font-size:14.5px;color:var(--mute);margin-top:3px}.plist .au b{color:var(--ink);font-weight:600}
+.plist .ve{font-size:14.5px;font-style:italic;margin-top:2px}
+.plist .ct{font-size:13.5px;color:var(--mute);text-align:right;white-space:nowrap}
+.pfoot{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:18px;color:var(--mute);font-size:14px}
+.pnote{color:var(--mute);padding:20px 0}
+@media(max-width:600px){.plist li{grid-template-columns:minmax(0,1fr)}.plist .ct{text-align:left}.plist .yr{font-size:15px}}
+@media(max-width:900px){.flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}.flow::before{display:none}.feature,.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero,.about,.pod .grid,.courses{grid-template-columns:minmax(0,1fr)}.axis,.row{grid-template-columns:minmax(0,1fr);gap:6px}.axis .lbl{display:none}}
+@media(max-width:600px){.flow{grid-template-columns:minmax(0,1fr)}.stages{font-size:12px;grid-template-columns:repeat(4,minmax(0,1fr))}nav ul{gap:0 14px}nav ul a{font-size:14px}.spot{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#top">Mahesh Panchagnula</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#institutions">Institutions</a></li>
+      <li><a href="#podcast">Podcast</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#join">Join</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="plate" role="img" aria-label="A liquid jet leaves a nozzle, breaks into ligaments and droplets, and the droplets turn into a connected network.">
+    <svg id="spray"></svg>
+  </div>
+  <div class="stages" aria-hidden="true"><span>Liquid sheet</span><span>Ligaments</span><span>Droplets</span><span>Networks and data</span></div>
+  <div class="band" style="padding-top:0">
+    <div class="wrap hero">
+      <div>
+        <h1>Mahesh V. Panchagnula</h1>
+        <p class="role">Alumni Community Chair Professor, Department of Applied Mechanics and Biomedical Engineering, IIT Madras</p>
+        <p class="lede">I study how liquids break up, how interfaces move, and what turbulence and data can tell us about the systems that produce them. I also build institutions that help students, startups and athletes.</p>
+        <div class="cta">
+          <a class="btn solid" href="#join">Work with me</a>
+          <a class="btn" href="#publications">Publications</a>
+        </div>
+      </div>
+      <aside class="now" aria-label="Current roles">
+        <h3>Now</h3>
+        <ul>
+          <li>Head, Centre of Excellence in Sports Science and Analytics (CESSA)</li>
+          <li>Host, The Prof. Mahesh Podcast</li>
+          <li>Teaching AM1100 Engineering Mechanics to 330 first-years</li>
+          <li>Keynote, ILASS-Asia, December 2026</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="about" class="band zone">
+  <div class="wrap about">
+    <div>
+      <h2>About</h2>
+      <p class="lede">B.Tech. from IIT Madras; M.S. and Ph.D. in Mechanical Engineering from Purdue. Industry R&amp;D, then a faculty career across two continents, with fluid mechanics as the constant.</p>
+      <div class="honours">
+        <span>Fellow, ASME</span>
+        <span>Outstanding Mechanical Engineer, Purdue</span>
+        <span>Faculty Associate, NCCRD</span>
+      </div>
+    </div>
+    <ol class="path" aria-label="Career path">
+      <li><b>B.Tech., IIT Madras</b><small>1992</small></li>
+      <li><b>M.S. and Ph.D., Purdue University</b><small>1994, 1998</small></li>
+      <li><b>R&amp;D Engineer, Goodrich Aerospace</b><small>1997 to 2002</small></li>
+      <li><b>General Manager, Excel India</b><small>2002 to 2004</small></li>
+      <li><b>Research Fellow, Lehigh University</b><small>2004 to 2005</small></li>
+      <li><b>Assistant, then Associate Professor, Tennessee Tech</b><small>2005 to 2010</small></li>
+      <li class="on"><b>IIT Madras</b><small>Associate Professor 2010, Professor 2014, now Alumni Community Chair Professor</small></li>
+    </ol>
+  </div>
+</section>
+
+<section id="research" class="band">
+  <div class="wrap">
+    <h2>Research: from sprays to networks</h2>
+    <p class="lede">Four connected themes. Each grew out of the one before it.</p>
+    <div class="flow" id="flow"></div>
+    <div class="feature" id="feature"></div>
+  </div>
+</section>
+
+<section id="publications" class="band zone">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <p class="lede">Updated automatically every week from OpenAlex. Click a year to filter.</p>
+    <div class="pstats" id="pstats"></div>
+    <div class="years" id="years" role="group" aria-label="Publications per year"></div>
+    <div class="yaxis" id="yaxis"></div>
+    <div class="ptools">
+      <input id="q" type="search" placeholder="Search titles, co-authors or journals" aria-label="Search publications">
+      <span id="kinds" role="group" aria-label="Type" style="display:flex;flex-wrap:wrap;gap:8px"></span>
+    </div>
+    <ul class="plist" id="plist"><li class="pnote">Loading publications…</li></ul>
+    <div class="pfoot"><span id="pmeta"></span><button class="chip" id="more" type="button" hidden>Show all</button></div>
+  </div>
+</section>
+
+<section id="institutions" class="band">
+  <div class="wrap">
+    <h2>Institutions built and led</h2>
+    <p class="lede">Roles at IIT Madras over the last decade.</p>
+    <div class="gantt" id="gantt"></div>
+    <div class="built">
+      <div><h3>Nirmaan</h3><p>Pre-incubator that helps IIT Madras students turn ideas into ventures.</p></div>
+      <a href="https://shaastramag.iitm.ac.in"><h3>Shaastra magazine</h3><p>Founded IIT Madras's science and technology magazine.</p></a>
+      <div><h3>Kotak-IITM Save Energy Mission</h3><p>Co-created this CSR-funded programme for energy conservation in industry.</p></div>
+      <div><h3>Startup mentoring</h3><p>Have an idea for a startup? Write to me with a one-page summary.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="podcast" class="band pod">
+  <div class="wrap grid">
+    <div>
+      <h2>The Prof. Mahesh Podcast</h2>
+      <p class="lede">Future. Simplyfied. A weekly conversation that helps students and parents make informed career choices in science and engineering, with summaries in English, Hindi, Telugu and Tamil.</p>
+      <ul class="guests">
+        <li>Sanjeev Sanyal<small>Careers in an unpredictable, AI-shaped world</small></li>
+        <li>Prof. Balaraman Ravindran<small>Emerging trends in AI and data science</small></li>
+        <li>Prof. Madhura Swaminathan<small>How food gets to our table</small></li>
+        <li>Prof. Bahgat Sammakia<small>Mechanical engineers and the heat of AI</small></li>
+      </ul>
+      <div class="cta">
+        <a class="btn solid" href="https://www.youtube.com/@ProfMaheshPodcast">Watch on YouTube</a>
+        <a class="btn" href="https://instagram.com/profmaheshpodcast">Instagram</a>
+      </div>
+    </div>
+    <div class="wave" id="wave" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section id="teaching" class="band zone">
+  <div class="wrap">
+    <h2>Teaching</h2>
+    <div class="spot">
+      <div class="num">330</div>
+      <div><h3>AM1100 Engineering Mechanics</h3><p style="margin:6px 0 0">Statics and dynamics for first-years, rebuilt with computational mechanics in Python, attitude dynamics of drones and spacecraft, and contact, friction and granular media.</p></div>
+    </div>
+    <div class="courses">
+      <div><h3>IIT Madras</h3><ul class="clist" id="iitm"></ul></div>
+      <div><h3>Tennessee Tech</h3><ul class="clist" id="tntech"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="join" class="band">
+  <div class="wrap">
+    <h2>Join the group</h2>
+    <p class="lede">Student training sits at the centre of how I work. I take students who want to combine physical intuition with data and computation.</p>
+    <div class="who"><span>Ph.D. and M.S. scholars</span><span>Dual degree and B.Tech. projects</span><span>Postdoctoral fellows</span><span>Interns from other institutions</span></div>
+    <div class="steps">
+      <div><h3>Pick a theme</h3><p>Read the research themes above and choose the one that excites you.</p></div>
+      <div><h3>Write to me</h3><p>Send your CV and one paragraph on what you want to work on and why.</p></div>
+      <div><h3>Talk</h3><p>If there is a fit, we set up a conversation about a first problem.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band zone">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="contact">
+      <div><small>Email</small><span class="big">mvp@iitm.ac.in</span><br><button class="copy" id="copy" type="button">Copy email</button></div>
+      <div><small>Phone</small><span class="big">+91 44 2257 4056</span></div>
+      <div><small>Office</small><span>Fluid Mechanics Lab, Room 209B<br>Dept. of Applied Mechanics and Biomedical Engineering<br>IIT Madras, Chennai 600036</span></div>
+      <div><small>Elsewhere</small><a href="https://www.linkedin.com/in/mahesh-panchagnula-6a89118">LinkedIn</a><br><a href="https://orcid.org/0000-0003-2943-6900">ORCID</a><br><a href="https://scholar.google.com/scholar?q=%22MV+Panchagnula%22">Google Scholar</a><br><a href="https://apm.iitm.ac.in">Department</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><span>Prof. Mahesh V. Panchagnula, IIT Madras</span><span>Site updated November 2026</span></div></footer>
+
+<script>
+{
+const themes=[
+ {t:"Atomization and sprays",d:"How liquid sheets and jets break into drops, and how to design the nozzles that make them.",p:["MEMS micro-atomizers for spray cooling and coating","Gas-centred swirl coaxial rocket injectors","Turbo Swirl Atomizer and injector optimisation"]},
+ {t:"Interfaces and active matter",d:"Drops, films and self-propelled fluids where surface forces decide the motion.",p:["Marangoni-propelled drops and Lévy walks","Sessile drops and contact angle hysteresis","Crowd crushes as a non-equilibrium phase transition"]},
+ {t:"Turbulence meets data",d:"Reading the statistics of a flow to infer what made it, and applying the same lens to the body.",p:["Inferring orifice geometry from turbulence statistics","Personalised aerosol deposition in human lungs","Breath turbulence signatures with machine learning"]},
+ {t:"Learning machines and networks",d:"Low-dimensional structure in neural networks, and dynamics on social networks.",p:["Hessian active subspaces and model order reduction","Opinion dynamics with indecision, bias and zealots","Threshold automata on graphs as opinion diffusion"]}
+];
+const feat=[
+ ["When turbulence reveals its origins","Statistical signatures of flow geometry. With M. Karunanethy and R. Rengaswamy. Journal manuscript, 2026."],
+ ["Personalised lung morphometry","Combining lung models with gamma scintigraphy to infer an individual's airway dimensions. Granted US patent with SVIMS, 2025."],
+ ["AI for spray research","Proposals for community-testable, AI-first ideas in atomization. ILASS-Asia keynote, December 2026."]
+];
+document.getElementById('flow').innerHTML=themes.map(x=>`<div class="node"><div class="dot"></div><h3>${x.t}</h3><p>${x.d}</p><ul>${x.p.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('');
+document.getElementById('feature').innerHTML=feat.map(f=>`<div><h3>${f[0]}</h3><small>${f[1]}</small></div>`).join('');
+
+const y0=2016,y1=2027,span=y1-y0;
+const roles=[
+ ["Director, Incubation Cell","IIT Madras Incubation Cell",2017,2021.5,""],
+ ["Dean, International and Alumni Relations","",2018.7,2020.1,""],
+ ["Dean, Alumni and Corporate Relations","",2020.1,2024,"fade"],
+ ["Head, CESSA","Sports science and analytics, est. 2020",2020,y1,"live"],
+ ["The Prof. Mahesh Podcast","Launched May 2025",2025.35,y1,"live"]
+];
+const ticks=[2016,2018,2020,2022,2024,2026];
+document.getElementById('gantt').innerHTML=
+ `<div class="axis"><span class="lbl"></span><div class="ticks">${ticks.map(t=>`<span>${t}</span>`).join('')}</div></div>`+
+ roles.map(r=>`<div class="row"><div class="lbl">${r[0]}${r[1]?`<small>${r[1]}</small>`:''}</div><div class="track"><span class="bar ${r[4]}" style="left:${(r[2]-y0)/span*100}%;width:${(r[3]-r[2])/span*100}%"></span></div></div>`).join('');
+
+const iitm=[["AM1100","Engineering Mechanics"],["AM2530","Foundations of Fluid Mechanics"],["AM5530","Advanced Fluid Mechanics"],["AM5113","Atomization and Sprays"],["AM5650","Nonlinear Dynamics"],["AM5600","Computational Techniques in Applied Mechanics"],["AM5117","Analytical Methods in Engineering Mechanics"],["AM5610","Measurements in Mechanics"],["ID5060","First Principles Tools in Engineering"],["ID5061","Engineering Skills I: Fabrication"],["ID5062","Engineering Skills II: Final Design"]];
+const tnt=[["ME6900","Special Topics: Combustion"],["ME6010","Conduction Heat Transfer"],["ME3720","Fluid Mechanics"],["ME4751","Energy Systems Laboratory"],["ME3210","Thermodynamics I"],["ME2330","Engineering Mechanics: Dynamics"]];
+const li=a=>a.map(c=>`<li><code>${c[0]}</code>${c[1]}</li>`).join('');
+document.getElementById('iitm').innerHTML=li(iitm);
+document.getElementById('tntech').innerHTML=li(tnt);
+
+const wv=document.getElementById('wave');
+wv.innerHTML=Array.from({length:36},(_,i)=>{const h=18+Math.abs(Math.sin(i*.55)*60+Math.sin(i*1.7)*22);return `<i class="${i===22?'a':''}" style="height:${Math.min(100,h)}%"></i>`}).join('');
+
+const cp=document.getElementById('copy');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('mvp@iitm.ac.in');cp.textContent='Email copied'}catch(e){cp.textContent='Select the address to copy'}});
+
+
+const P={all:[],year:null,kind:'All',q:'',open:false};
+const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const auth=a=>{const n=a.length,b=a.map(x=>/panchagnula/i.test(x)?`<b>${esc(x)}</b>`:esc(x));return n>8?b.slice(0,6).join(', ')+', … '+b[n-1]:b.join(', ')};
+const renderList=()=>{
+ const q=P.q.toLowerCase();
+ const f=P.all.filter(p=>(!P.year||p.year===P.year)&&(P.kind==='All'||p.kind===P.kind)&&(!q||(p.title+' '+p.venue+' '+p.authors.join(' ')).toLowerCase().includes(q)));
+ const lim=P.open||P.year||q?f.length:12;
+ document.getElementById('plist').innerHTML=f.length?f.slice(0,lim).map(p=>`<li><span class="yr">${p.year??''}</span><div><a href="${esc(p.url)}">${esc(p.title)}</a><div class="au">${auth(p.authors)}</div><div class="ve">${esc(p.venue||p.kind)}</div></div><span class="ct">${p.cited_by?p.cited_by+(p.cited_by===1?' citation':' citations'):''}</span></li>`).join(''):'<li class="pnote">No publications match. Clear the search or pick another year.</li>';
+ const more=document.getElementById('more');more.hidden=!!(P.year||q)||f.length<=12;more.textContent=P.open?'Show recent only':`Show all ${f.length}`;
+ document.querySelectorAll('#years button').forEach(b=>b.classList.toggle('on',+b.dataset.y===P.year));
+};
+fetch('publications.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+ P.all=d.publications;
+ const recent=P.all.filter(p=>p.year>=new Date().getFullYear()-2).length;
+ document.getElementById('pstats').innerHTML=[[d.count,'publications'],[(d.total_citations||0).toLocaleString('en-IN'),'citations'],[d.h_index,'h-index'],[recent,'in the last three years']].map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join('');
+ const ys=P.all.map(p=>p.year).filter(Boolean),lo=Math.min(...ys),hi=Math.max(...ys,new Date().getFullYear());
+ const cnt={};ys.forEach(y=>cnt[y]=(cnt[y]||0)+1);const mx=Math.max(...Object.values(cnt));
+ const yrs=[];for(let y=lo;y<=hi;y++)yrs.push(y);
+ document.getElementById('years').innerHTML=yrs.map(y=>`<button type="button" data-y="${y}" aria-label="${y}: ${cnt[y]||0} publications" title="${y}: ${cnt[y]||0}"><i style="height:${(cnt[y]||0)/mx*100}%"></i></button>`).join('');
+ document.getElementById('yaxis').innerHTML=`<span>${lo}</span><span>${Math.round((lo+hi)/2)}</span><span>${hi}</span>`;
+ const kinds=['All',...['Journal','Conference','Book','Preprint'].filter(k=>P.all.some(p=>p.kind===k))];
+ document.getElementById('kinds').innerHTML=kinds.map(k=>`<button class="chip" type="button" data-k="${k}" aria-pressed="${k==='All'}">${k}</button>`).join('');
+ document.getElementById('pmeta').innerHTML=`Source: <a href="${esc(d.source)}">OpenAlex</a>, linked to <a href="${esc(d.orcid)}">ORCID</a>. Last updated ${esc(d.updated)}.`;
+ renderList();
+}).catch(()=>{document.getElementById('plist').innerHTML='<li class="pnote">The publication list could not load. See <a href="https://orcid.org/0000-0003-2943-6900">ORCID</a> or <a href="https://scholar.google.com/scholar?q=%22MV+Panchagnula%22">Google Scholar</a>.</li>'});
+document.getElementById('years').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const y=+b.dataset.y;P.year=P.year===y?null:y;renderList()});
+document.getElementById('kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;P.kind=b.dataset.k;document.querySelectorAll('#kinds button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderList()});
+document.getElementById('q').addEventListener('input',e=>{P.q=e.target.value.trim();renderList()});
+document.getElementById('more').addEventListener('click',()=>{P.open=!P.open;renderList()});
+
+const svg=document.getElementById('spray');
+const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const draw=()=>{
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+ const r=rng(7),cy=H*.5,small=W<520,k=small?.55:1;
+ const ink='var(--ink)',acc='var(--acc)',blue='var(--blue)';
+ let s='';
+ const nx=W*.07;
+ s+=`<path d="M0 ${cy-H*.17} L${nx*.7} ${cy-H*.17} L${nx} ${cy-H*.035} L${nx} ${cy+H*.035} L${nx*.7} ${cy+H*.17} L0 ${cy+H*.17} Z" fill="${ink}"/>`;
+ s+=`<rect x="0" y="${cy-H*.17}" width="${nx*.7}" height="3" fill="var(--glow)" opacity=".35"/>`;
+ const sx=nx,ex=W*.3,N=40;let top=[],bot=[];
+ for(let i=0;i<=N;i++){const f=i/N,x=sx+(ex-sx)*f,w=H*.03+H*.11*f,a=Math.sin(f*12)*H*.025*f;top.push(`${x.toFixed(1)} ${(cy-w+a).toFixed(1)}`);bot.unshift(`${x.toFixed(1)} ${(cy+w*.85+a).toFixed(1)}`)}
+ s+=`<path d="M${top.join(' L')} L${bot.join(' L')} Z" fill="${ink}" opacity=".92"/>`;
+ for(let i=0;i<Math.round(16*k);i++){const x=W*.3+r()*W*.14,y=cy+(r()-.5)*H*.38,l=8+r()*22,w=2+r()*4,ang=(r()-.5)*40;s+=`<ellipse cx="${x}" cy="${y}" rx="${l}" ry="${w}" transform="rotate(${ang} ${x} ${y})" fill="${ink}"/>`}
+ for(let i=0;i<Math.round(70*k);i++){const f=r(),x=W*.42+f*W*.22,sp=.42+f*.4,y=cy+(r()-.5)*H*sp,rad=7-f*4.5+r()*2;s+=`<circle cx="${x}" cy="${y}" r="${Math.max(1.4,rad)}" fill="${ink}"/>`}
+ const nodes=[];for(let i=0;i<Math.round(46*k);i++){const f=r(),x=W*.62+f*W*.36,sp=.7+f*.25;nodes.push([x,cy+(r()-.5)*H*sp,2.5+r()*4.5])}
+ let e='';nodes.forEach((a,i)=>{const d=nodes.map((b,j)=>[j,(a[0]-b[0])**2+(a[1]-b[1])**2]).filter(q=>q[0]!==i).sort((p,q)=>p[1]-q[1]).slice(0,2);d.forEach(([j],n)=>{const b=nodes[j];e+=`<line class="edge" style="animation-delay:${(.2+(a[0]-W*.62)/(W*.36)*1.2).toFixed(2)}s" x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${blue}" stroke-width="1.2" opacity=".55"/>`})});
+ s+=e;
+ nodes.forEach((a,i)=>{s+=`<circle cx="${a[0]}" cy="${a[1]}" r="${a[2]}" fill="${i%9===4?acc:(i%3===0?blue:ink)}"/>`});
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=s;
+};
+const ro=new ResizeObserver(draw);ro.observe(svg);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1313 @@
+{
+ "updated": "2026-11-23",
+ "source": "https://openalex.org/A5012495817",
+ "orcid": "https://orcid.org/0000-0003-2943-6900",
+ "total_citations": 1701,
+ "h_index": 24,
+ "count": 85,
+ "publications": [
+  {
+   "title": "Particle transport in oscillatory flows with streamwise nonuniformity: effects of particle inertia and thermal fluctuations",
+   "year": 2025,
+   "date": "2025-11-10",
+   "authors": [
+    "Prabhash Kumar",
+    "Mahesh V. Panchagnula",
+    "Anubhab Roy"
+   ],
+   "venue": "The European Physical Journal Special Topics",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1140/epjs/s11734-025-02057-1",
+   "url": "https://doi.org/10.1140/epjs/s11734-025-02057-1",
+   "cited_by": 1
+  },
+  {
+   "title": "Trapping and transport of inertial particles in a Taylor-Green vortex: Effects of added mass and history force",
+   "year": 2025,
+   "date": "2025-10-23",
+   "authors": [
+    "Prabhash Kumar",
+    "Anu V. S. Nath",
+    "Mahesh V. Panchagnula",
+    "Anubhab Roy"
+   ],
+   "venue": "Physical Review Fluids",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1103/jv92-2mx3",
+   "url": "https://doi.org/10.1103/jv92-2mx3",
+   "cited_by": 2
+  },
+  {
+   "title": "Perspectives on physics-based one-dimensional modeling of lung physiology",
+   "year": 2025,
+   "date": "2025-09-24",
+   "authors": [
+    "Aranyak Chakravarty",
+    "Debjit Kundu",
+    "Mahesh V. Panchagnula",
+    "Alladi Mohan",
+    "Neelesh A. Patankar"
+   ],
+   "venue": "Frontiers in Physiology",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.3389/fphys.2025.1635983",
+   "url": "https://doi.org/10.3389/fphys.2025.1635983",
+   "cited_by": 4
+  },
+  {
+   "title": "Patient-specific estimation of distal lung morphometry using aerosol deposition data",
+   "year": 2025,
+   "date": "2025-07-29",
+   "authors": [
+    "S. G. Karthiga Devi",
+    "Alladi Mohan",
+    "Kalawat T.C",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Frontiers in Physiology",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.3389/fphys.2025.1611545",
+   "url": "https://doi.org/10.3389/fphys.2025.1611545",
+   "cited_by": 0
+  },
+  {
+   "title": "Laminar separation bubble in a spinning ball aerodynamics",
+   "year": 2025,
+   "date": "2025-07-01",
+   "authors": [
+    "Navaneeth Krishnan",
+    "Vagesh D. Narasimhamurthy",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Physics of Fluids",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1063/5.0281815",
+   "url": "https://doi.org/10.1063/5.0281815",
+   "cited_by": 4
+  },
+  {
+   "title": "Stochastic asymmetric bronchial tree models for population-scale variability in dosimetry",
+   "year": 2025,
+   "date": "2025-06-20",
+   "authors": [
+    "Debjit Kundu",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Journal of Aerosol Science",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.jaerosci.2025.106622",
+   "url": "https://doi.org/10.1016/j.jaerosci.2025.106622",
+   "cited_by": 5
+  },
+  {
+   "title": "Stirring with the phase angle ϕ : Unlocking chaos in slow sub-periodic viscous flows",
+   "year": 2025,
+   "date": "2025-04-30",
+   "authors": [
+    "Prabhash Kumar",
+    "Prahallada Jutur",
+    "Anubhab Roy",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Physical Review Fluids",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1103/physrevfluids.10.064101",
+   "url": "https://doi.org/10.1103/physrevfluids.10.064101",
+   "cited_by": 2
+  },
+  {
+   "title": "Numerical simulations of a cricket ball trajectory",
+   "year": 2025,
+   "date": "2025-04-17",
+   "authors": [
+    "Pasunuru Sai Vineeth",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Sadhana",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1007/s12046-025-02725-x",
+   "url": "https://doi.org/10.1007/s12046-025-02725-x",
+   "cited_by": 1
+  },
+  {
+   "title": "Upstream flow geometries can be uniquely learnt from single-point turbulence signatures",
+   "year": 2024,
+   "date": "2024-12-14",
+   "authors": [
+    "Mukesh Karunanethy",
+    "Raghunathan Rengaswamy",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "arXiv (Cornell University)",
+   "kind": "Preprint",
+   "doi": "https://doi.org/10.48550/arxiv.2412.10630",
+   "url": "https://doi.org/10.48550/arxiv.2412.10630",
+   "cited_by": 0
+  },
+  {
+   "title": "The impact of asymmetric branching on particle deposition in conducting airways",
+   "year": 2024,
+   "date": "2024-07-26",
+   "authors": [
+    "Shouvik Ghorui",
+    "Debjit Kundu",
+    "Aranyak Chakravarty",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "International Journal of Multiphase Flow",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.ijmultiphaseflow.2024.104935",
+   "url": "https://doi.org/10.1016/j.ijmultiphaseflow.2024.104935",
+   "cited_by": 5
+  },
+  {
+   "title": "User authentication system based on human exhaled breath physics",
+   "year": 2024,
+   "date": "2024-04-22",
+   "authors": [
+    "Mukesh Karunanethy",
+    "Rahul S. Tripathi",
+    "Mahesh V. Panchagnula",
+    "Raghunathan Rengaswamy"
+   ],
+   "venue": "PLoS ONE",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1371/journal.pone.0301971",
+   "url": "https://doi.org/10.1371/journal.pone.0301971",
+   "cited_by": 6
+  },
+  {
+   "title": "Evidence of Chaotic Mixing in the Alveolar Region of the Lung",
+   "year": 2024,
+   "date": "2024-03-20",
+   "authors": [
+    "Prabhash Kumar",
+    "Prahallada Jutur",
+    "Anubhab Roy",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "arXiv (Cornell University)",
+   "kind": "Preprint",
+   "doi": "https://doi.org/10.48550/arxiv.2403.13917",
+   "url": "https://doi.org/10.48550/arxiv.2403.13917",
+   "cited_by": 3
+  },
+  {
+   "title": "Mitigation of gas entrainment in swirling free surface flows",
+   "year": 2024,
+   "date": "2024-01-01",
+   "authors": [
+    "Faizan Ulla Khan",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Physics of Fluids",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1063/5.0179316",
+   "url": "https://doi.org/10.1063/5.0179316",
+   "cited_by": 0
+  },
+  {
+   "title": "Asymmetric lung increases particle filtration by deposition",
+   "year": 2023,
+   "date": "2023-06-03",
+   "authors": [
+    "Debjit Kundu",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Scientific Reports",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1038/s41598-023-36176-3",
+   "url": "https://doi.org/10.1038/s41598-023-36176-3",
+   "cited_by": 10
+  },
+  {
+   "title": "Inhalation of virus-loaded droplets as a clinically plausible pathway to deep lung infection",
+   "year": 2023,
+   "date": "2023-01-19",
+   "authors": [
+    "Aranyak Chakravarty",
+    "Mahesh V. Panchagnula",
+    "Neelesh A. Patankar"
+   ],
+   "venue": "Frontiers in Physiology",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.3389/fphys.2023.1073165",
+   "url": "https://doi.org/10.3389/fphys.2023.1073165",
+   "cited_by": 14
+  },
+  {
+   "title": "Pulmonary drug delivery and retention: A computational study to identify plausible parameters based on a coupled airway-mucus flow model",
+   "year": 2022,
+   "date": "2022-06-02",
+   "authors": [
+    "Aranyak Chakravarty",
+    "Mahesh V. Panchagnula",
+    "Alladi Mohan",
+    "Neelesh A. Patankar"
+   ],
+   "venue": "PLoS Computational Biology",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1371/journal.pcbi.1010143",
+   "url": "https://doi.org/10.1371/journal.pcbi.1010143",
+   "cited_by": 36
+  },
+  {
+   "title": "Order-stampede transitions in human crowds: The role of individualistic and cooperative forces",
+   "year": 2022,
+   "date": "2022-04-11",
+   "authors": [
+    "Ahmed Syed",
+    "Sumesh P. Thampi",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Physica A Statistical Mechanics and its Applications",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.physa.2022.127349",
+   "url": "https://doi.org/10.1016/j.physa.2022.127349",
+   "cited_by": 10
+  },
+  {
+   "title": "Spatio-temporal microstructure of sprays: data science-based analysis and modelling",
+   "year": 2021,
+   "date": "2021-02-10",
+   "authors": [
+    "Akshay S. Acharya",
+    "Sri Vallabha Deevi",
+    "K. Dhivyaraja",
+    "Arun Kumar Tangirala",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Journal of Fluid Mechanics",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1017/jfm.2020.1116",
+   "url": "https://doi.org/10.1017/jfm.2020.1116",
+   "cited_by": 5
+  },
+  {
+   "title": "An experimental study of respiratory aerosol transport in phantom lung bronchioles",
+   "year": 2020,
+   "date": "2020-11-01",
+   "authors": [
+    "Arnab Kumar Mallik",
+    "Soumalya Mukherjee",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Physics of Fluids",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1063/5.0029899",
+   "url": "https://doi.org/10.1063/5.0029899",
+   "cited_by": 28
+  },
+  {
+   "title": "Breakup morphology of expelled respiratory liquid: From the perspective of hydrodynamic instabilities",
+   "year": 2020,
+   "date": "2020-09-01",
+   "authors": [
+    "M. Vadivukkarasan",
+    "K. Dhivyaraja",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Physics of Fluids",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1063/5.0022858",
+   "url": "https://doi.org/10.1063/5.0022858",
+   "cited_by": 39
+  },
+  {
+   "title": "Lévy walking droplets",
+   "year": 2020,
+   "date": "2020-08-03",
+   "authors": [
+    "V. S. Akella",
+    "R. Rajesh",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Physical Review Fluids",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1103/physrevfluids.5.084002",
+   "url": "https://doi.org/10.1103/physrevfluids.5.084002",
+   "cited_by": 5
+  },
+  {
+   "title": "Experimental and computational investigations of gas entrainment in SFR due to rotation of partially submerged pump shaft",
+   "year": 2020,
+   "date": "2020-04-08",
+   "authors": [
+    "Faizan Ulla Khan",
+    "Mahesh V. Panchagnula",
+    "Karuppanna Velusamy"
+   ],
+   "venue": "Annals of Nuclear Energy",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.anucene.2020.107413",
+   "url": "https://doi.org/10.1016/j.anucene.2020.107413",
+   "cited_by": 5
+  },
+  {
+   "title": "PHASE DOPPLER PARTICLE ANALYSER (PDPA) CHARACTERIZATION AND MODELING OF SPRAYS FROM ORTHOGONALLY INTERACTING WATER AND AIR JETS",
+   "year": 2020,
+   "date": "2020-01-01",
+   "authors": [
+    "Arnab Kumar Mallik",
+    "Tushar Pratim Sarma",
+    "Aritras Roy",
+    "Mahesh V. Panchagnula",
+    "Satyanarayanan Seshadri"
+   ],
+   "venue": "Journal of Flow Visualization and Image Processing",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1615/jflowvisimageproc.2020031030",
+   "url": "https://doi.org/10.1615/jflowvisimageproc.2020031030",
+   "cited_by": 5
+  },
+  {
+   "title": "Destabilization characteristics of three dimensional Rayleigh–Taylor mechanism on a cylindrical interface",
+   "year": 2019,
+   "date": "2019-12-11",
+   "authors": [
+    "M. Vadivukkarasan",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Meccanica",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1007/s11012-019-01086-0",
+   "url": "https://doi.org/10.1007/s11012-019-01086-0",
+   "cited_by": 8
+  },
+  {
+   "title": "Aerosol transport in a breathing alveolus",
+   "year": 2019,
+   "date": "2019-12-01",
+   "authors": [
+    "Aranyak Chakravarty",
+    "Neelesh A. Patankar",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Physics of Fluids",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1063/1.5127787",
+   "url": "https://doi.org/10.1063/1.5127787",
+   "cited_by": 24
+  },
+  {
+   "title": "Analysis and classification of droplet characteristics from atomizers using multifractal analysis",
+   "year": 2019,
+   "date": "2019-11-07",
+   "authors": [
+    "Vedasri Godavarthi",
+    "K. Dhivyaraja",
+    "R. I. Sujith",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Scientific Reports",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1038/s41598-019-52596-6",
+   "url": "https://doi.org/10.1038/s41598-019-52596-6",
+   "cited_by": 9
+  },
+  {
+   "title": "Phase separation in binary fluid mixtures with symmetric and asymmetric Schmidt numbers: A DPD study",
+   "year": 2019,
+   "date": "2019-06-19",
+   "authors": [
+    "Harinadha Gidituri",
+    "V. S. Akella",
+    "Srikanth Vedantam",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "The Journal of Chemical Physics",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1063/1.5088540",
+   "url": "https://doi.org/10.1063/1.5088540",
+   "cited_by": 8
+  },
+  {
+   "title": "Dynamics of a fully wetted Marangoni surfer at the fluid–fluid interface",
+   "year": 2019,
+   "date": "2019-03-06",
+   "authors": [
+    "Harinadha Gidituri",
+    "Mahesh V. Panchagnula",
+    "Andrey Pototsky"
+   ],
+   "venue": "Soft Matter",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1039/c8sm02102c",
+   "url": "https://doi.org/10.1039/c8sm02102c",
+   "cited_by": 19
+  },
+  {
+   "title": "On the brachistochrone of a fluid-filled cylinder",
+   "year": 2019,
+   "date": "2019-02-26",
+   "authors": [
+    "Srikanth Sarma Gurram",
+    "Sharan Raja",
+    "Pallab Sinha Mahapatra",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Journal of Fluid Mechanics",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1017/jfm.2019.70",
+   "url": "https://doi.org/10.1017/jfm.2019.70",
+   "cited_by": 9
+  },
+  {
+   "title": "Sparse Game Changers Restore Collective Motion in Panicked Human Crowds",
+   "year": 2019,
+   "date": "2019-01-30",
+   "authors": [
+    "Ajinkya Kulkarni",
+    "Sumesh P. Thampi",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Physical Review Letters",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1103/physrevlett.122.048002",
+   "url": "https://doi.org/10.1103/physrevlett.122.048002",
+   "cited_by": 24
+  },
+  {
+   "title": "A STUDY OF SPRAY PERFORMANCE OF MEMS BASED MICROSCALE PRESSURE SWIRL ATOMIZER",
+   "year": 2019,
+   "date": "2019-01-01",
+   "authors": [
+    "D. Kumaran",
+    "Srinivas A Tadigadapa",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Atomization and Sprays",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1615/atomizspr.2019030877",
+   "url": "https://doi.org/10.1615/atomizspr.2019030877",
+   "cited_by": 5
+  },
+  {
+   "title": "Dynamical similarity and universality of drop size and velocity spectra in sprays",
+   "year": 2018,
+   "date": "2018-12-07",
+   "authors": [
+    "K. Dhivyaraja",
+    "David E. Gaddes",
+    "Eugene J. Freeman",
+    "Srinivas A Tadigadapa",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Journal of Fluid Mechanics",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1017/jfm.2018.893",
+   "url": "https://doi.org/10.1017/jfm.2018.893",
+   "cited_by": 47
+  },
+  {
+   "title": "Phase synchronization and collective interaction of multiple flamelets in a laboratory scale spray combustor",
+   "year": 2018,
+   "date": "2018-09-07",
+   "authors": [
+    "Samadhan A. Pawar",
+    "Mahesh V. Panchagnula",
+    "R. I. Sujith"
+   ],
+   "venue": "Proceedings of the Combustion Institute",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.proci.2018.08.045",
+   "url": "https://doi.org/10.1016/j.proci.2018.08.045",
+   "cited_by": 8
+  },
+  {
+   "title": "Dissipative particle dynamics study of phase separation in binary fluid mixtures in periodic and confined domains",
+   "year": 2017,
+   "date": "2017-08-21",
+   "authors": [
+    "Harinadha Gidituri",
+    "D. Vijay Anand",
+    "Srikanth Vedantam",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "The Journal of Chemical Physics",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1063/1.4999096",
+   "url": "https://doi.org/10.1063/1.4999096",
+   "cited_by": 5
+  },
+  {
+   "title": "Transitions between multiple dynamical states in a confined dense active-particle system",
+   "year": 2017,
+   "date": "2017-06-28",
+   "authors": [
+    "Pallab Sinha Mahapatra",
+    "Ajinkya Kulkarni",
+    "Sam Mathew",
+    "Mahesh V. Panchagnula",
+    "Srikanth Vedantam"
+   ],
+   "venue": "Physical review. E",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1103/physreve.95.062610",
+   "url": "https://doi.org/10.1103/physreve.95.062610",
+   "cited_by": 12
+  },
+  {
+   "title": "Feature Correlation Velocimetry for Measuring Instantaneous Liquid Sheet Velocity",
+   "year": 2017,
+   "date": "2017-06-20",
+   "authors": [
+    "Kizhakkelan Sudhakaran Siddharth",
+    "Mahesh V. Panchagnula",
+    "T. John Tharakan"
+   ],
+   "venue": "Journal of Fluids Engineering",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1115/1.4036593",
+   "url": "https://doi.org/10.1115/1.4036593",
+   "cited_by": 23
+  },
+  {
+   "title": "Shapes of Splattered Drops",
+   "year": 2017,
+   "date": "2017-04-24",
+   "authors": [
+    "Sri Vallabha Deevi",
+    "Nachiketa Janardan",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Langmuir",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1021/acs.langmuir.7b00933",
+   "url": "https://doi.org/10.1021/acs.langmuir.7b00933",
+   "cited_by": 0
+  },
+  {
+   "title": "Authors’ response",
+   "year": 2017,
+   "date": "2017-04-01",
+   "authors": [
+    "Alladi Mohan",
+    "SAparna Reddy",
+    "Alok Sachan",
+    "K.V.S. Sarma",
+    "D Prabath Kumar",
+    "Mahesh V. Panchagnula",
+    "P Vln Srinivasa Rao",
+    "Bhattaram Siddhartha Kumar",
+    "P Krishnaprasanthi"
+   ],
+   "venue": "The Indian Journal of Medical Research",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.4103/0971-5916.213767",
+   "url": "https://doi.org/10.4103/0971-5916.213767",
+   "cited_by": 0
+  },
+  {
+   "title": "Spreading and hole formation in natural oil films on aqueous solutions",
+   "year": 2017,
+   "date": "2017-02-14",
+   "authors": [
+    "K. Swaminathan",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.colsurfa.2017.02.028",
+   "url": "https://doi.org/10.1016/j.colsurfa.2017.02.028",
+   "cited_by": 3
+  },
+  {
+   "title": "EFFECT OF GAS SWIRL ON THE PERFORMANCE OF A GAS-CENTERED SWIRL CO-AXIAL INJECTOR",
+   "year": 2017,
+   "date": "2017-01-01",
+   "authors": [
+    "Kizhakkelan Sudhakaran Siddharth",
+    "Mahesh V. Panchagnula",
+    "T. John Tharakan"
+   ],
+   "venue": "Atomization and Sprays",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1615/atomizspr.2017019923",
+   "url": "https://doi.org/10.1615/atomizspr.2017019923",
+   "cited_by": 17
+  },
+  {
+   "title": "Combined Rayleigh–Taylor and Kelvin–Helmholtz instabilities on an annular liquid sheet",
+   "year": 2016,
+   "date": "2016-12-22",
+   "authors": [
+    "M. Vadivukkarasan",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Journal of Fluid Mechanics",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1017/jfm.2016.784",
+   "url": "https://doi.org/10.1017/jfm.2016.784",
+   "cited_by": 40
+  },
+  {
+   "title": "Rayleigh-Taylor Instability Induced Liquid Atomization",
+   "year": 2016,
+   "date": "2016-09-21",
+   "authors": [
+    "M. Vadivukkarasan",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Lecture notes in mechanical engineering",
+   "kind": "Book",
+   "doi": "https://doi.org/10.1007/978-81-322-2743-4_14",
+   "url": "https://doi.org/10.1007/978-81-322-2743-4_14",
+   "cited_by": 2
+  },
+  {
+   "title": "Designing aerosol size distribution to minimize inter-subject variability of alveolar deposition",
+   "year": 2016,
+   "date": "2016-08-24",
+   "authors": [
+    "S. G. Karthiga Devi",
+    "Mahesh V. Panchagnula",
+    "Alladi Mohan"
+   ],
+   "venue": "Journal of Aerosol Science",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.jaerosci.2016.08.005",
+   "url": "https://doi.org/10.1016/j.jaerosci.2016.08.005",
+   "cited_by": 14
+  },
+  {
+   "title": "Derivation & validation of glycosylated haemoglobin (HbA1c) cut-off value as a diagnostic test for type 2 diabetes in south Indian population",
+   "year": 2016,
+   "date": "2016-08-01",
+   "authors": [
+    "Alladi Mohan",
+    "SAparna Reddy",
+    "Alok Sachan",
+    "Kvs Sarma",
+    "D Prabath Kumar",
+    "Mahesh V. Panchagnula",
+    "PVLN Srinivasa Rao",
+    "Bhattaram Siddhartha Kumar",
+    "P Krishnaprasanthi"
+   ],
+   "venue": "The Indian Journal of Medical Research",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.4103/0971-5916.195035",
+   "url": "https://doi.org/10.4103/0971-5916.195035",
+   "cited_by": 9
+  },
+  {
+   "title": "Helical modes in combined Rayleigh–Taylor and Kelvin–Helmholtz instability of a cylindrical interface",
+   "year": 2016,
+   "date": "2016-06-22",
+   "authors": [
+    "M. Vadivukkarasan",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "International Journal of Spray and Combustion Dynamics",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1177/1756827716642159",
+   "url": "https://doi.org/10.1177/1756827716642159",
+   "cited_by": 25
+  },
+  {
+   "title": "Effect of size distribution on mixing of a polydisperse wet granular material in a belt-driven enclosure",
+   "year": 2016,
+   "date": "2016-04-12",
+   "authors": [
+    "Pallab Sinha Mahapatra",
+    "Sam Mathew",
+    "Mahesh V. Panchagnula",
+    "Srikanth Vedantam"
+   ],
+   "venue": "Granular Matter",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1007/s10035-016-0633-1",
+   "url": "https://doi.org/10.1007/s10035-016-0633-1",
+   "cited_by": 12
+  },
+  {
+   "title": "Onset of sliding motion in sessile drops with initially non-circular contact lines",
+   "year": 2016,
+   "date": "2016-03-19",
+   "authors": [
+    "Nachiketa Janardan",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.colsurfa.2016.03.046",
+   "url": "https://doi.org/10.1016/j.colsurfa.2016.03.046",
+   "cited_by": 6
+  },
+  {
+   "title": "Intermittency Route to Combustion Instability in a Laboratory Spray Combustor",
+   "year": 2015,
+   "date": "2015-10-21",
+   "authors": [
+    "Samadhan A. Pawar",
+    "R. Vishnu",
+    "M. Vadivukkarasan",
+    "Mahesh V. Panchagnula",
+    "R. I. Sujith"
+   ],
+   "venue": "Journal of Engineering for Gas Turbines and Power",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1115/1.4031405",
+   "url": "https://doi.org/10.1115/1.4031405",
+   "cited_by": 43
+  },
+  {
+   "title": "A novel coupled fluid–particle DEM for simulating dense granular slurry dynamics",
+   "year": 2015,
+   "date": "2015-07-16",
+   "authors": [
+    "Pavan D. Bonkinpillewar",
+    "Ajinkya Kulkarni",
+    "Mahesh V. Panchagnula",
+    "Srikanth Vedantam"
+   ],
+   "venue": "Granular Matter",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1007/s10035-015-0572-2",
+   "url": "https://doi.org/10.1007/s10035-015-0572-2",
+   "cited_by": 17
+  },
+  {
+   "title": "Liquid marbles: Physics and applications",
+   "year": 2015,
+   "date": "2015-05-01",
+   "authors": [
+    "Nachiketa Janardan",
+    "Mahesh V. Panchagnula",
+    "Edward Yu. Bormashenko"
+   ],
+   "venue": "Sadhana",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1007/s12046-015-0365-7",
+   "url": "https://doi.org/10.1007/s12046-015-0365-7",
+   "cited_by": 18
+  },
+  {
+   "title": "NOC: Engineering Mechanics Statics and Dynamics",
+   "year": 2015,
+   "date": "2015-01-01",
+   "authors": [
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "",
+   "kind": "Journal",
+   "doi": null,
+   "url": "http://doer.col.org/handle/123456789/6849",
+   "cited_by": 0
+  },
+  {
+   "title": "Dispersion of Polydisperse Droplets in a Pulsating Flow Field",
+   "year": 2015,
+   "date": "2015-01-01",
+   "authors": [
+    "Pallab Sinha Mahapatra",
+    "Achintya Mukhopadhyay",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Procedia IUTAM",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.piutam.2015.04.033",
+   "url": "https://doi.org/10.1016/j.piutam.2015.04.033",
+   "cited_by": 7
+  },
+  {
+   "title": "Trends in Multiphase Modeling and Simulation of Sprays",
+   "year": 2014,
+   "date": "2014-12-01",
+   "authors": [
+    "Ravi Kolakaluri",
+    "Shankar Subramaniam",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "International Journal of Spray and Combustion Dynamics",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1260/1756-8277.6.4.317",
+   "url": "https://doi.org/10.1260/1756-8277.6.4.317",
+   "cited_by": 21
+  },
+  {
+   "title": "Dynamics and stability of a fluid filled cylinder rolling on an inclined plane",
+   "year": 2014,
+   "date": "2014-08-28",
+   "authors": [
+    "Rohit Supekar",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "arXiv (Cornell University)",
+   "kind": "Preprint",
+   "doi": "https://doi.org/10.48550/arxiv.1408.6654",
+   "url": "https://doi.org/10.48550/arxiv.1408.6654",
+   "cited_by": 2
+  },
+  {
+   "title": "Effect of the initial conditions on the onset of motion in sessile drops on tilted plates",
+   "year": 2014,
+   "date": "2014-05-28",
+   "authors": [
+    "Nachiketa Janardan",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.colsurfa.2014.05.051",
+   "url": "https://doi.org/10.1016/j.colsurfa.2014.05.051",
+   "cited_by": 48
+  },
+  {
+   "title": "Experimental and computational study of triple line shape and evolution on heterogeneous surfaces",
+   "year": 2014,
+   "date": "2014-04-26",
+   "authors": [
+    "Neeharika Anantharaju",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.colsurfa.2014.04.052",
+   "url": "https://doi.org/10.1016/j.colsurfa.2014.04.052",
+   "cited_by": 5
+  },
+  {
+   "title": "THE EFFECT OF VISCOSITY AND CONVECTION ON THE STABILITY OF ANNULAR LIQUID SHEETS",
+   "year": 2014,
+   "date": "2014-01-01",
+   "authors": [
+    "Mahesh V. Panchagnula",
+    "Paul E. Sojka",
+    "Anil K. Bajaj"
+   ],
+   "venue": "Atomization and Sprays",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1615/atomizspr.2014010501",
+   "url": "https://doi.org/10.1615/atomizspr.2014010501",
+   "cited_by": 1
+  },
+  {
+   "title": "Translational research in neglected tropical diseases: Looking beyond the boundaries!",
+   "year": 2013,
+   "date": "2013-01-01",
+   "authors": [
+    "Alladi Mohan",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "The Journal of Clinical and Scientific Research",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.4103/2277-5706.241253",
+   "url": "https://doi.org/10.4103/2277-5706.241253",
+   "cited_by": 0
+  },
+  {
+   "title": "SCHEDULE OF ALL EXPERT LECTURES",
+   "year": 2013,
+   "date": "2013-01-01",
+   "authors": [
+    "Homi Κ. Bhabha",
+    "Mahesh V. Panchagnula",
+    "P. Krishnamachar"
+   ],
+   "venue": "",
+   "kind": "Journal",
+   "doi": null,
+   "url": "http://www.nith.ac.in/fmfp2013/speaker.pdf",
+   "cited_by": 0
+  },
+  {
+   "title": "APPLICATION OF POPULATION BALANCE MODEL TO COMBINED ATOMIZATION AND EVAPORATION PROCESSES IN DENSE SPRAYS",
+   "year": 2013,
+   "date": "2013-01-01",
+   "authors": [
+    "Narayana P. Rayapati",
+    "Mahesh V. Panchagnula",
+    "John Peddieson"
+   ],
+   "venue": "Atomization and Sprays",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1615/atomizspr.2013007388",
+   "url": "https://doi.org/10.1615/atomizspr.2013007388",
+   "cited_by": 4
+  },
+  {
+   "title": "Sweating Liquid Micro-Marbles: Dropwise Condensation on Hydrophobic Nanoparticulate Materials",
+   "year": 2012,
+   "date": "2012-10-08",
+   "authors": [
+    "Prasad S. Bhosale",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Langmuir",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1021/la303133y",
+   "url": "https://doi.org/10.1021/la303133y",
+   "cited_by": 24
+  },
+  {
+   "title": "Three-dimensional equilibrium shapes of drops on hysteretic surfaces",
+   "year": 2012,
+   "date": "2012-09-08",
+   "authors": [
+    "Bharadwaj R. Prabhala",
+    "Mahesh V. Panchagnula",
+    "Srikanth Vedantam"
+   ],
+   "venue": "Colloid & Polymer Science",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1007/s00396-012-2774-z",
+   "url": "https://doi.org/10.1007/s00396-012-2774-z",
+   "cited_by": 29
+  },
+  {
+   "title": "Eulerian Multiphase Population Balance Model of Atomizing, Swirling Flows",
+   "year": 2011,
+   "date": "2011-06-01",
+   "authors": [
+    "Narayana P. Rayapati",
+    "Mahesh V. Panchagnula",
+    "John Peddieson",
+    "John Short",
+    "Steven P. Smith"
+   ],
+   "venue": "International Journal of Spray and Combustion Dynamics",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1260/1756-8277.3.2.111",
+   "url": "https://doi.org/10.1260/1756-8277.3.2.111",
+   "cited_by": 9
+  },
+  {
+   "title": "Length Scale Effects In Wetting Of Chemically Heterogeneous Surfaces",
+   "year": 2010,
+   "date": "2010-11-29",
+   "authors": [
+    "Neeharika Anantharaju",
+    "Mahesh V. Panchagnula",
+    "Srikanth Vedantam"
+   ],
+   "venue": "BRILL eBooks",
+   "kind": "Book",
+   "doi": "https://doi.org/10.1163/ej.9789004169326.i-400.25",
+   "url": "https://doi.org/10.1163/ej.9789004169326.i-400.25",
+   "cited_by": 4
+  },
+  {
+   "title": "Is the Cassie−Baxter Formula Relevant?",
+   "year": 2010,
+   "date": "2010-10-22",
+   "authors": [
+    "Y. Kwon",
+    "Siwon Choi",
+    "Neeharika Anantharaju",
+    "J. Lee",
+    "Mahesh V. Panchagnula",
+    "Neelesh A. Patankar"
+   ],
+   "venue": "Langmuir",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1021/la102981e",
+   "url": "https://doi.org/10.1021/la102981e",
+   "cited_by": 66
+  },
+  {
+   "title": "Analytical solutions for convective fragmentation",
+   "year": 2010,
+   "date": "2010-10-13",
+   "authors": [
+    "Narayana P. Rayapati",
+    "Srimani Bhamidipati",
+    "John Peddieson",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Mechanics Research Communications",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.mechrescom.2010.09.008",
+   "url": "https://doi.org/10.1016/j.mechrescom.2010.09.008",
+   "cited_by": 4
+  },
+  {
+   "title": "Analytical solutions for particulate pipe flows with fragmentation, evaporation, and diffusion",
+   "year": 2010,
+   "date": "2010-07-28",
+   "authors": [
+    "Narayana P. Rayapati",
+    "Srimani Bhamidipati",
+    "John Peddieson",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Mechanics Research Communications",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.mechrescom.2010.07.012",
+   "url": "https://doi.org/10.1016/j.mechrescom.2010.07.012",
+   "cited_by": 6
+  },
+  {
+   "title": "Perturbation Solution of the Shape of a Nonaxisymmetric Sessile Drop",
+   "year": 2010,
+   "date": "2010-06-09",
+   "authors": [
+    "Bharadwaj R. Prabhala",
+    "Mahesh V. Panchagnula",
+    "Venkat R. Subramanian",
+    "Srikanth Vedantam"
+   ],
+   "venue": "Langmuir",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1021/la101168b",
+   "url": "https://doi.org/10.1021/la101168b",
+   "cited_by": 24
+  },
+  {
+   "title": "On Synthesizing Solid Polyelectrolyte Microspheres from Evaporating Liquid Marbles",
+   "year": 2010,
+   "date": "2010-04-08",
+   "authors": [
+    "Prasad S. Bhosale",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Langmuir",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1021/la100551r",
+   "url": "https://doi.org/10.1021/la100551r",
+   "cited_by": 46
+  },
+  {
+   "title": "Continuum Representation for Simulating Discrete Events of Battery Operation",
+   "year": 2009,
+   "date": "2009-12-04",
+   "authors": [
+    "Vijayasekaran Boovaragavan",
+    "Venkatasailanathan Ramadesigan",
+    "Mahesh V. Panchagnula",
+    "Venkat R. Subramanian"
+   ],
+   "venue": "Journal of The Electrochemical Society",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1149/1.3258044",
+   "url": "https://doi.org/10.1149/1.3258044",
+   "cited_by": 12
+  },
+  {
+   "title": "Combined buoyancy and viscous effects in liquid–liquid flows in a vertical pipe",
+   "year": 2009,
+   "date": "2009-06-21",
+   "authors": [
+    "Bhadraiah Vempati",
+    "Mahesh V. Panchagnula",
+    "Alparslan Öztekin",
+    "Sudhakar Neti"
+   ],
+   "venue": "Acta Mechanica",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1007/s00707-009-0191-2",
+   "url": "https://doi.org/10.1007/s00707-009-0191-2",
+   "cited_by": 5
+  },
+  {
+   "title": "Evaporating drops on patterned surfaces: Transition from pinned to moving triple line",
+   "year": 2009,
+   "date": "2009-05-19",
+   "authors": [
+    "Neeharika Anantharaju",
+    "Mahesh V. Panchagnula",
+    "Sudhakar Neti"
+   ],
+   "venue": "Journal of Colloid and Interface Science",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.jcis.2009.04.095",
+   "url": "https://doi.org/10.1016/j.jcis.2009.04.095",
+   "cited_by": 124
+  },
+  {
+   "title": "Asymmetric Wetting of Patterned Surfaces Composed of Intrinsically Hysteretic Materials",
+   "year": 2009,
+   "date": "2009-04-30",
+   "authors": [
+    "Neeharika Anantharaju",
+    "Mahesh V. Panchagnula",
+    "Srikanth Vedantam"
+   ],
+   "venue": "Langmuir",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1021/la900341r",
+   "url": "https://doi.org/10.1021/la900341r",
+   "cited_by": 22
+  },
+  {
+   "title": "Trends in science and engineering output from China and India",
+   "year": 2009,
+   "date": "2009-01-01",
+   "authors": [
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "",
+   "kind": "Journal",
+   "doi": null,
+   "url": "https://publications.iitm.ac.in/publication/trends-in-science-and-engineering-output-from-china-and-india",
+   "cited_by": 1
+  },
+  {
+   "title": "Mechanically robust nanoparticle stabilized transparent liquid marbles",
+   "year": 2008,
+   "date": "2008-07-21",
+   "authors": [
+    "Prasad S. Bhosale",
+    "Mahesh V. Panchagnula",
+    "Holly A. Stretz"
+   ],
+   "venue": "Applied Physics Letters",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1063/1.2959853",
+   "url": "https://doi.org/10.1063/1.2959853",
+   "cited_by": 141
+  },
+  {
+   "title": "Constitutive modeling of contact angle hysteresis",
+   "year": 2008,
+   "date": "2008-02-22",
+   "authors": [
+    "Srikanth Vedantam",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Journal of Colloid and Interface Science",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/j.jcis.2008.01.056",
+   "url": "https://doi.org/10.1016/j.jcis.2008.01.056",
+   "cited_by": 50
+  },
+  {
+   "title": "Phase Field Modeling of Hysteresis in Sessile Drops",
+   "year": 2007,
+   "date": "2007-10-24",
+   "authors": [
+    "Srikanth Vedantam",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Physical Review Letters",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1103/physrevlett.99.176102",
+   "url": "https://doi.org/10.1103/physrevlett.99.176102",
+   "cited_by": 40
+  },
+  {
+   "title": "Effect of Three-Phase Contact Line Topology on Dynamic Contact Angles on Heterogeneous Surfaces",
+   "year": 2007,
+   "date": "2007-10-13",
+   "authors": [
+    "Neeharika Anantharaju",
+    "Mahesh V. Panchagnula",
+    "Srikanth Vedantam",
+    "Sudhakar Neti",
+    "Svetlana Tatić-Lučić"
+   ],
+   "venue": "Langmuir",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1021/la702023e",
+   "url": "https://doi.org/10.1021/la702023e",
+   "cited_by": 80
+  },
+  {
+   "title": "Numerical Investigation of Liquid-Liquid Coaxial Flows",
+   "year": 2006,
+   "date": "2006-12-08",
+   "authors": [
+    "Bhadraiah Vempati",
+    "Mahesh V. Panchagnula",
+    "Alparslan Öztekin",
+    "Sudhakar Neti"
+   ],
+   "venue": "Journal of Fluids Engineering",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1115/1.2734223",
+   "url": "https://doi.org/10.1115/1.2734223",
+   "cited_by": 11
+  },
+  {
+   "title": "LASER INDUCED FLUOROMETRY AND VELOCIMETRY: IMPLEMENTATION OF QUANTUM DOTS AS FLUOROPHORES",
+   "year": 2006,
+   "date": "2006-01-01",
+   "authors": [
+    "Sahithi Kandlakunta",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "",
+   "kind": "Journal",
+   "doi": null,
+   "url": "http://apm.iitm.ac.in/fmlab/mvp/files/IMECE2006-14980.pdf",
+   "cited_by": 0
+  },
+  {
+   "title": "Spatial droplet velocity and size profiles in effervescent atomizer-produced sprays",
+   "year": 1999,
+   "date": "1999-05-01",
+   "authors": [
+    "Mahesh V. Panchagnula",
+    "Paul E. Sojka"
+   ],
+   "venue": "Fuel",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1016/s0016-2361(98)00192-6",
+   "url": "https://doi.org/10.1016/s0016-2361(98)00192-6",
+   "cited_by": 71
+  },
+  {
+   "title": "The Influence of Atomizing Gas Molecular Weight on Low Mass Flowrate Effervescent Atomizer Performance",
+   "year": 1998,
+   "date": "1998-12-01",
+   "authors": [
+    "M. T. Lund",
+    "Christopher Q. Jian",
+    "Paul E. Sojka",
+    "Jayavant P. Gore",
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Journal of Fluids Engineering",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1115/1.2820733",
+   "url": "https://doi.org/10.1115/1.2820733",
+   "cited_by": 26
+  },
+  {
+   "title": "Stability of annular liquid sheets",
+   "year": 1998,
+   "date": "1998-12-01",
+   "authors": [
+    "Mahesh V. Panchagnula"
+   ],
+   "venue": "Purdue e-Pubs (Purdue University System)",
+   "kind": "Preprint",
+   "doi": null,
+   "url": "https://docs.lib.purdue.edu/dissertations/AAI9900245",
+   "cited_by": 1
+  },
+  {
+   "title": "On the three-dimensional instability of a swirling, annular, inviscid liquid sheet subject to unequal gas velocities",
+   "year": 1996,
+   "date": "1996-12-01",
+   "authors": [
+    "Mahesh V. Panchagnula",
+    "Paul E. Sojka",
+    "Philip J. Santangelo"
+   ],
+   "venue": "Physics of Fluids",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1063/1.869119",
+   "url": "https://doi.org/10.1063/1.869119",
+   "cited_by": 74
+  },
+  {
+   "title": "Momentum rate probe for use with two-phase flows",
+   "year": 1996,
+   "date": "1996-05-01",
+   "authors": [
+    "Stuart G. Bush",
+    "Jim Bennett",
+    "Paul E. Sojka",
+    "Mahesh V. Panchagnula",
+    "Michael W. Plesniak"
+   ],
+   "venue": "Review of Scientific Instruments",
+   "kind": "Journal",
+   "doi": "https://doi.org/10.1063/1.1146992",
+   "url": "https://doi.org/10.1063/1.1146992",
+   "cited_by": 11
+  }
+ ]
+}
