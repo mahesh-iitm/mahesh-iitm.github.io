@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "source": "https://openalex.org/A5012495817",
  "orcid": "https://orcid.org/0000-0003-2943-6900",
- "total_citations": 1701,
+ "total_citations": 1706,
  "h_index": 24,
  "count": 85,
  "publications": [
@@ -100,7 +100,7 @@
    "cited_by": 5
   },
   {
-   "title": "Stirring with the phase angle ϕ : Unlocking chaos in slow sub-periodic viscous flows",
+   "title": "Stirring with the phase angle ϕ: Unlocking chaos in slow sub-periodic viscous flows",
    "year": 2025,
    "date": "2025-04-30",
    "authors": [
@@ -138,7 +138,7 @@
     "Raghunathan Rengaswamy",
     "Mahesh V. Panchagnula"
    ],
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "kind": "Preprint",
    "doi": "https://doi.org/10.48550/arxiv.2412.10630",
    "url": "https://doi.org/10.48550/arxiv.2412.10630",
@@ -186,7 +186,7 @@
     "Anubhab Roy",
     "Mahesh V. Panchagnula"
    ],
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "kind": "Preprint",
    "doi": "https://doi.org/10.48550/arxiv.2403.13917",
    "url": "https://doi.org/10.48550/arxiv.2403.13917",
@@ -296,7 +296,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1063/5.0029899",
    "url": "https://doi.org/10.1063/5.0029899",
-   "cited_by": 28
+   "cited_by": 29
   },
   {
    "title": "Breakup morphology of expelled respiratory liquid: From the perspective of hydrodynamic instabilities",
@@ -311,7 +311,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1063/5.0022858",
    "url": "https://doi.org/10.1063/5.0022858",
-   "cited_by": 39
+   "cited_by": 40
   },
   {
    "title": "Lévy walking droplets",
@@ -387,7 +387,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1063/1.5127787",
    "url": "https://doi.org/10.1063/1.5127787",
-   "cited_by": 24
+   "cited_by": 25
   },
   {
    "title": "Analysis and classification of droplet characteristics from atomizers using multifractal analysis",
@@ -403,7 +403,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1038/s41598-019-52596-6",
    "url": "https://doi.org/10.1038/s41598-019-52596-6",
-   "cited_by": 9
+   "cited_by": 8
   },
   {
    "title": "Phase separation in binary fluid mixtures with symmetric and asymmetric Schmidt numbers: A DPD study",
@@ -625,7 +625,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1615/atomizspr.2017019923",
    "url": "https://doi.org/10.1615/atomizspr.2017019923",
-   "cited_by": 17
+   "cited_by": 18
   },
   {
    "title": "Combined Rayleigh–Taylor and Kelvin–Helmholtz instabilities on an annular liquid sheet",
@@ -639,7 +639,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1017/jfm.2016.784",
    "url": "https://doi.org/10.1017/jfm.2016.784",
-   "cited_by": 40
+   "cited_by": 39
   },
   {
    "title": "Rayleigh-Taylor Instability Induced Liquid Atomization",
@@ -750,7 +750,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1115/1.4031405",
    "url": "https://doi.org/10.1115/1.4031405",
-   "cited_by": 43
+   "cited_by": 42
   },
   {
    "title": "A novel coupled fluid–particle DEM for simulating dense granular slurry dynamics",
@@ -834,7 +834,7 @@
     "Rohit Supekar",
     "Mahesh V. Panchagnula"
    ],
-   "venue": "arXiv (Cornell University)",
+   "venue": "arXiv",
    "kind": "Preprint",
    "doi": "https://doi.org/10.48550/arxiv.1408.6654",
    "url": "https://doi.org/10.48550/arxiv.1408.6654",
@@ -886,7 +886,7 @@
   {
    "title": "Translational research in neglected tropical diseases: Looking beyond the boundaries!",
    "year": 2013,
-   "date": "2013-01-01",
+   "date": "2013-04-01",
    "authors": [
     "Alladi Mohan",
     "Mahesh V. Panchagnula"
@@ -971,7 +971,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1260/1756-8277.3.2.111",
    "url": "https://doi.org/10.1260/1756-8277.3.2.111",
-   "cited_by": 9
+   "cited_by": 8
   },
   {
    "title": "Length Scale Effects In Wetting Of Chemically Heterogeneous Surfaces",
@@ -1113,7 +1113,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/j.jcis.2009.04.095",
    "url": "https://doi.org/10.1016/j.jcis.2009.04.095",
-   "cited_by": 124
+   "cited_by": 126
   },
   {
    "title": "Asymmetric Wetting of Patterned Surfaces Composed of Intrinsically Hysteretic Materials",
@@ -1170,7 +1170,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/j.jcis.2008.01.056",
    "url": "https://doi.org/10.1016/j.jcis.2008.01.056",
-   "cited_by": 50
+   "cited_by": 51
   },
   {
    "title": "Phase Field Modeling of Hysteresis in Sessile Drops",
@@ -1184,7 +1184,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1103/physrevlett.99.176102",
    "url": "https://doi.org/10.1103/physrevlett.99.176102",
-   "cited_by": 40
+   "cited_by": 39
   },
   {
    "title": "Effect of Three-Phase Contact Line Topology on Dynamic Contact Angles on Heterogeneous Surfaces",
@@ -1245,7 +1245,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/s0016-2361(98)00192-6",
    "url": "https://doi.org/10.1016/s0016-2361(98)00192-6",
-   "cited_by": 71
+   "cited_by": 73
   },
   {
    "title": "The Influence of Atomizing Gas Molecular Weight on Low Mass Flowrate Effervescent Atomizer Performance",
@@ -1262,7 +1262,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1115/1.2820733",
    "url": "https://doi.org/10.1115/1.2820733",
-   "cited_by": 26
+   "cited_by": 28
   },
   {
    "title": "Stability of annular liquid sheets",
@@ -1290,7 +1290,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1063/1.869119",
    "url": "https://doi.org/10.1063/1.869119",
-   "cited_by": 74
+   "cited_by": 75
   },
   {
    "title": "Momentum rate probe for use with two-phase flows",
