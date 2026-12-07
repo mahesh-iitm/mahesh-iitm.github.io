@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "source": "https://openalex.org/A5012495817",
  "orcid": "https://orcid.org/0000-0003-2943-6900",
- "total_citations": 1706,
+ "total_citations": 1717,
  "h_index": 24,
  "count": 85,
  "publications": [
@@ -174,7 +174,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1371/journal.pone.0301971",
    "url": "https://doi.org/10.1371/journal.pone.0301971",
-   "cited_by": 6
+   "cited_by": 7
   },
   {
    "title": "Evidence of Chaotic Mixing in the Alveolar Region of the Lung",
@@ -311,7 +311,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1063/5.0022858",
    "url": "https://doi.org/10.1063/5.0022858",
-   "cited_by": 40
+   "cited_by": 41
   },
   {
    "title": "Lévy walking droplets",
@@ -372,7 +372,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1007/s11012-019-01086-0",
    "url": "https://doi.org/10.1007/s11012-019-01086-0",
-   "cited_by": 8
+   "cited_by": 9
   },
   {
    "title": "Aerosol transport in a breathing alveolus",
@@ -387,7 +387,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1063/1.5127787",
    "url": "https://doi.org/10.1063/1.5127787",
-   "cited_by": 25
+   "cited_by": 24
   },
   {
    "title": "Analysis and classification of droplet characteristics from atomizers using multifractal analysis",
@@ -625,7 +625,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1615/atomizspr.2017019923",
    "url": "https://doi.org/10.1615/atomizspr.2017019923",
-   "cited_by": 18
+   "cited_by": 19
   },
   {
    "title": "Combined Rayleigh–Taylor and Kelvin–Helmholtz instabilities on an annular liquid sheet",
@@ -639,7 +639,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1017/jfm.2016.784",
    "url": "https://doi.org/10.1017/jfm.2016.784",
-   "cited_by": 39
+   "cited_by": 40
   },
   {
    "title": "Rayleigh-Taylor Instability Induced Liquid Atomization",
@@ -703,7 +703,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1177/1756827716642159",
    "url": "https://doi.org/10.1177/1756827716642159",
-   "cited_by": 25
+   "cited_by": 27
   },
   {
    "title": "Effect of size distribution on mixing of a polydisperse wet granular material in a belt-driven enclosure",
@@ -766,7 +766,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1007/s10035-015-0572-2",
    "url": "https://doi.org/10.1007/s10035-015-0572-2",
-   "cited_by": 17
+   "cited_by": 18
   },
   {
    "title": "Liquid marbles: Physics and applications",
@@ -1245,7 +1245,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/s0016-2361(98)00192-6",
    "url": "https://doi.org/10.1016/s0016-2361(98)00192-6",
-   "cited_by": 73
+   "cited_by": 75
   },
   {
    "title": "The Influence of Atomizing Gas Molecular Weight on Low Mass Flowrate Effervescent Atomizer Performance",
@@ -1262,7 +1262,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1115/1.2820733",
    "url": "https://doi.org/10.1115/1.2820733",
-   "cited_by": 28
+   "cited_by": 29
   },
   {
    "title": "Stability of annular liquid sheets",
@@ -1290,7 +1290,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1063/1.869119",
    "url": "https://doi.org/10.1063/1.869119",
-   "cited_by": 75
+   "cited_by": 76
   },
   {
    "title": "Momentum rate probe for use with two-phase flows",
