@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "source": "https://openalex.org/A5012495817",
  "orcid": "https://orcid.org/0000-0003-2943-6900",
- "total_citations": 1717,
- "h_index": 24,
+ "total_citations": 1722,
+ "h_index": 23,
  "count": 85,
  "publications": [
   {
@@ -387,7 +387,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1063/1.5127787",
    "url": "https://doi.org/10.1063/1.5127787",
-   "cited_by": 24
+   "cited_by": 22
   },
   {
    "title": "Analysis and classification of droplet characteristics from atomizers using multifractal analysis",
@@ -668,7 +668,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/j.jaerosci.2016.08.005",
    "url": "https://doi.org/10.1016/j.jaerosci.2016.08.005",
-   "cited_by": 14
+   "cited_by": 13
   },
   {
    "title": "Derivation & validation of glycosylated haemoglobin (HbA1c) cut-off value as a diagnostic test for type 2 diabetes in south Indian population",
@@ -750,7 +750,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1115/1.4031405",
    "url": "https://doi.org/10.1115/1.4031405",
-   "cited_by": 42
+   "cited_by": 43
   },
   {
    "title": "A novel coupled fluid–particle DEM for simulating dense granular slurry dynamics",
@@ -939,7 +939,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1021/la303133y",
    "url": "https://doi.org/10.1021/la303133y",
-   "cited_by": 24
+   "cited_by": 25
   },
   {
    "title": "Three-dimensional equilibrium shapes of drops on hysteretic surfaces",
@@ -971,7 +971,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1260/1756-8277.3.2.111",
    "url": "https://doi.org/10.1260/1756-8277.3.2.111",
-   "cited_by": 8
+   "cited_by": 10
   },
   {
    "title": "Length Scale Effects In Wetting Of Chemically Heterogeneous Surfaces",
@@ -1004,7 +1004,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1021/la102981e",
    "url": "https://doi.org/10.1021/la102981e",
-   "cited_by": 66
+   "cited_by": 65
   },
   {
    "title": "Analytical solutions for convective fragmentation",
@@ -1082,7 +1082,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1149/1.3258044",
    "url": "https://doi.org/10.1149/1.3258044",
-   "cited_by": 12
+   "cited_by": 13
   },
   {
    "title": "Combined buoyancy and viscous effects in liquid–liquid flows in a vertical pipe",
@@ -1113,7 +1113,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/j.jcis.2009.04.095",
    "url": "https://doi.org/10.1016/j.jcis.2009.04.095",
-   "cited_by": 126
+   "cited_by": 125
   },
   {
    "title": "Asymmetric Wetting of Patterned Surfaces Composed of Intrinsically Hysteretic Materials",
@@ -1128,7 +1128,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1021/la900341r",
    "url": "https://doi.org/10.1021/la900341r",
-   "cited_by": 22
+   "cited_by": 23
   },
   {
    "title": "Trends in science and engineering output from China and India",
@@ -1156,7 +1156,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1063/1.2959853",
    "url": "https://doi.org/10.1063/1.2959853",
-   "cited_by": 141
+   "cited_by": 143
   },
   {
    "title": "Constitutive modeling of contact angle hysteresis",
@@ -1217,7 +1217,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1115/1.2734223",
    "url": "https://doi.org/10.1115/1.2734223",
-   "cited_by": 11
+   "cited_by": 12
   },
   {
    "title": "LASER INDUCED FLUOROMETRY AND VELOCIMETRY: IMPLEMENTATION OF QUANTUM DOTS AS FLUOROPHORES",
@@ -1245,7 +1245,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/s0016-2361(98)00192-6",
    "url": "https://doi.org/10.1016/s0016-2361(98)00192-6",
-   "cited_by": 75
+   "cited_by": 76
   },
   {
    "title": "The Influence of Atomizing Gas Molecular Weight on Low Mass Flowrate Effervescent Atomizer Performance",
