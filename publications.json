@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "source": "https://openalex.org/A5012495817",
  "orcid": "https://orcid.org/0000-0003-2943-6900",
- "total_citations": 1722,
+ "total_citations": 1737,
  "h_index": 23,
  "count": 85,
  "publications": [
@@ -127,7 +127,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1007/s12046-025-02725-x",
    "url": "https://doi.org/10.1007/s12046-025-02725-x",
-   "cited_by": 1
+   "cited_by": 2
   },
   {
    "title": "Upstream flow geometries can be uniquely learnt from single-point turbulence signatures",
@@ -218,7 +218,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1038/s41598-023-36176-3",
    "url": "https://doi.org/10.1038/s41598-023-36176-3",
-   "cited_by": 10
+   "cited_by": 11
   },
   {
    "title": "Inhalation of virus-loaded droplets as a clinically plausible pathway to deep lung infection",
@@ -249,7 +249,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1371/journal.pcbi.1010143",
    "url": "https://doi.org/10.1371/journal.pcbi.1010143",
-   "cited_by": 36
+   "cited_by": 37
   },
   {
    "title": "Order-stampede transitions in human crowds: The role of individualistic and cooperative forces",
@@ -450,7 +450,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1017/jfm.2019.70",
    "url": "https://doi.org/10.1017/jfm.2019.70",
-   "cited_by": 9
+   "cited_by": 10
   },
   {
    "title": "Sparse Game Changers Restore Collective Motion in Panicked Human Crowds",
@@ -497,7 +497,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1017/jfm.2018.893",
    "url": "https://doi.org/10.1017/jfm.2018.893",
-   "cited_by": 47
+   "cited_by": 48
   },
   {
    "title": "Phase synchronization and collective interaction of multiple flamelets in a laboratory scale spray combustor",
@@ -606,7 +606,7 @@
     "K. Swaminathan",
     "Mahesh V. Panchagnula"
    ],
-   "venue": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
+   "venue": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/j.colsurfa.2017.02.028",
    "url": "https://doi.org/10.1016/j.colsurfa.2017.02.028",
@@ -729,7 +729,7 @@
     "Nachiketa Janardan",
     "Mahesh V. Panchagnula"
    ],
-   "venue": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
+   "venue": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/j.colsurfa.2016.03.046",
    "url": "https://doi.org/10.1016/j.colsurfa.2016.03.046",
@@ -848,11 +848,11 @@
     "Nachiketa Janardan",
     "Mahesh V. Panchagnula"
    ],
-   "venue": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
+   "venue": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/j.colsurfa.2014.05.051",
    "url": "https://doi.org/10.1016/j.colsurfa.2014.05.051",
-   "cited_by": 48
+   "cited_by": 49
   },
   {
    "title": "Experimental and computational study of triple line shape and evolution on heterogeneous surfaces",
@@ -862,7 +862,7 @@
     "Neeharika Anantharaju",
     "Mahesh V. Panchagnula"
    ],
-   "venue": "Colloids and Surfaces A Physicochemical and Engineering Aspects",
+   "venue": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/j.colsurfa.2014.04.052",
    "url": "https://doi.org/10.1016/j.colsurfa.2014.04.052",
@@ -1066,7 +1066,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1021/la100551r",
    "url": "https://doi.org/10.1021/la100551r",
-   "cited_by": 46
+   "cited_by": 48
   },
   {
    "title": "Continuum Representation for Simulating Discrete Events of Battery Operation",
@@ -1113,7 +1113,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/j.jcis.2009.04.095",
    "url": "https://doi.org/10.1016/j.jcis.2009.04.095",
-   "cited_by": 125
+   "cited_by": 127
   },
   {
    "title": "Asymmetric Wetting of Patterned Surfaces Composed of Intrinsically Hysteretic Materials",
@@ -1156,7 +1156,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1063/1.2959853",
    "url": "https://doi.org/10.1063/1.2959853",
-   "cited_by": 143
+   "cited_by": 144
   },
   {
    "title": "Constitutive modeling of contact angle hysteresis",
@@ -1170,7 +1170,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/j.jcis.2008.01.056",
    "url": "https://doi.org/10.1016/j.jcis.2008.01.056",
-   "cited_by": 51
+   "cited_by": 52
   },
   {
    "title": "Phase Field Modeling of Hysteresis in Sessile Drops",
@@ -1245,7 +1245,7 @@
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/s0016-2361(98)00192-6",
    "url": "https://doi.org/10.1016/s0016-2361(98)00192-6",
-   "cited_by": 76
+   "cited_by": 77
   },
   {
    "title": "The Influence of Atomizing Gas Molecular Weight on Low Mass Flowrate Effervescent Atomizer Performance",
