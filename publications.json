@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "source": "https://openalex.org/A5012495817",
  "orcid": "https://orcid.org/0000-0003-2943-6900",
  "total_citations": 1737,
@@ -260,7 +260,7 @@
     "Sumesh P. Thampi",
     "Mahesh V. Panchagnula"
    ],
-   "venue": "Physica A Statistical Mechanics and its Applications",
+   "venue": "Physica A: Statistical Mechanics and its Applications",
    "kind": "Journal",
    "doi": "https://doi.org/10.1016/j.physa.2022.127349",
    "url": "https://doi.org/10.1016/j.physa.2022.127349",
@@ -489,7 +489,7 @@
    "authors": [
     "K. Dhivyaraja",
     "David E. Gaddes",
-    "Eugene J. Freeman",
+    "Eugene Freeman",
     "Srinivas A Tadigadapa",
     "Mahesh V. Panchagnula"
    ],
@@ -649,7 +649,7 @@
     "M. Vadivukkarasan",
     "Mahesh V. Panchagnula"
    ],
-   "venue": "Lecture notes in mechanical engineering",
+   "venue": "Lecture Notes in Mechanical Engineering",
    "kind": "Book",
    "doi": "https://doi.org/10.1007/978-81-322-2743-4_14",
    "url": "https://doi.org/10.1007/978-81-322-2743-4_14",
@@ -771,7 +771,7 @@
   {
    "title": "Liquid marbles: Physics and applications",
    "year": 2015,
-   "date": "2015-05-01",
+   "date": "2015-05-28",
    "authors": [
     "Nachiketa Janardan",
     "Mahesh V. Panchagnula",
